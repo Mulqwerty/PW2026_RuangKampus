@@ -10,11 +10,11 @@ Aplikasi web fullstack sistem peminjaman ruangan dan fasilitas kampus (Laborator
 
 | Nama | NPM | Peran | Fitur yang Dipegang (UI sampai Database) |
 | :--- | :--- | :--- | :--- |
-| Azriel | [NPM Azriel] | Ketua | Autentikasi & Role (Better Auth), Setup Database, Proteksi Dashboard Admin, Deploy Vercel |
-| Farid | [NPM Farid] | Anggota 1 | Katalog Publik (Beranda, Daftar Ruangan Live Search & Filter, Detail `[slug]` + API Cuaca Open-Meteo, Tentang, 404) & `GET /api/ruangan` |
-| Ardhi | [NPM Ardhi] | Anggota 2 | Dashboard Statistik, CRUD Ruangan & Relasi Many-to-Many Fasilitas, `POST/PATCH/DELETE /api/ruangan`, Upload Gambar Supabase Storage |
-| Marsya | [NPM Marsya] | Anggota 3 | Fitur Transaksi Booking User (`/booking-saya`), Approval Booking Admin (`/dashboard/booking`), & Export Laporan PDF |
-| Erik | [NPM Erik] | Anggota 4 | CRUD Master Kategori & Fasilitas (`/dashboard/kategori`) serta Fitur Ulasan & Rating Ruangan |
+| Azriel | 243040016 | Ketua | Autentikasi & Role (Better Auth), Setup Database, Proteksi Dashboard Admin, Deploy Vercel |
+| Farid | 243040012 | Anggota 1 | Katalog Publik (Beranda, Daftar Ruangan Live Search & Filter, Detail `[slug]` + API Cuaca Open-Meteo, Tentang, 404) & `GET /api/ruangan` |
+| Ardhi | 243040002 | Anggota 2 | Dashboard Statistik, CRUD Ruangan & Relasi Many-to-Many Fasilitas, `POST/PATCH/DELETE /api/ruangan`, Upload Gambar Supabase Storage |
+| Marsya | 253040103 | Anggota 3 | Fitur Transaksi Booking User (`/booking-saya`), Approval Booking Admin (`/dashboard/booking`), & Export Laporan PDF |
+| Erik | 243040013 | Anggota 4 | CRUD Master Kategori & Fasilitas (`/dashboard/kategori`) serta Fitur Ulasan & Rating Ruangan |
 
 ## Akun Demo
 
