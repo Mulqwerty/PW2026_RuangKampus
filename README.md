@@ -2,9 +2,9 @@
 
 Aplikasi web fullstack sistem peminjaman ruangan dan fasilitas kampus (Laboratorium, Aula Seminar, dan Ruang Rapat) berbasis Next.js 16 App Router, Prisma ORM, Supabase PostgreSQL, dan Better Auth.
 
-- **Tim** : [Isi Nama Tim Kalian, misal: Tim ByteForge]
+- **Tim** : [Suka Suka Azriel]
 - **Live** : https://pw2026-ruangkampus.vercel.app
-- **Mentor** : [Isi Nama Mentor Praktikum]
+- **Mentor** : [Kang Aidil]
 
 ## Anggota & Pembagian Fitur
 
